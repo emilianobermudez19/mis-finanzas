@@ -1,0 +1,15 @@
+# Secretos — nunca subir
+.env
+.streamlit/secrets.toml
+
+# Base de datos local (ya no se usa, por si acaso)
+*.db
+
+# Entorno virtual
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
